@@ -74,6 +74,7 @@ if (config.save){
             }
         }
         if (data) tokenManager.set(data ?? undefined);
+        data = tokenManager.get();
 
         tokenManager.on("change", async (data) => {
             try {
